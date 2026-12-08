@@ -4,6 +4,94 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.127.1](https://github.com/promptfoo/promptfoo/compare/0.127.0...0.127.1) (2026-12-08)
+
+
+### Features
+
+* **providers:** add Claude Managed Agents workflows ([#11550](https://github.com/promptfoo/promptfoo/issues/11550)) ([b2c8bba](https://github.com/promptfoo/promptfoo/commit/b2c8bba150282e0595383af0a2f081db7a8e8b4f))
+* **providers:** export portable custom code schemas ([#12817](https://github.com/promptfoo/promptfoo/issues/12817)) ([e92d180](https://github.com/promptfoo/promptfoo/commit/e92d1806b87b06f227f343c57aeb91124cee2676))
+* **providers:** export portable WebSocket schemas ([#12816](https://github.com/promptfoo/promptfoo/issues/12816)) ([7e72669](https://github.com/promptfoo/promptfoo/commit/7e726695871ea3eac4430b7d4c6d48733bdc2079))
+* **providers:** link Anthropic calls to Claude API tracing ([#12019](https://github.com/promptfoo/promptfoo/issues/12019)) ([97f6815](https://github.com/promptfoo/promptfoo/commit/97f681553579cbddf4a0bd3ce947e48c73873627))
+* **redteam:** add Enterprise target and scan template skills ([#10933](https://github.com/promptfoo/promptfoo/issues/10933)) ([1ea21af](https://github.com/promptfoo/promptfoo/commit/1ea21afd3887f8ccff4a164e8553dbe51f0dcff9))
+
+
+### Bug Fixes
+
+* **assertions:** preserve drive letters in file grader paths ([#12929](https://github.com/promptfoo/promptfoo/issues/12929)) ([820ad29](https://github.com/promptfoo/promptfoo/commit/820ad29ab77932cf1bcc7507536c7d555e3bf755))
+* **assertions:** skip rfdc clone of live grading providers ([#10502](https://github.com/promptfoo/promptfoo/issues/10502)) ([0b21044](https://github.com/promptfoo/promptfoo/commit/0b21044e3314de026794a1bd4f45a5d92ff1f3b1))
+* **cli:** accept absolute paths for --model-outputs ([#12927](https://github.com/promptfoo/promptfoo/issues/12927)) ([a2caa22](https://github.com/promptfoo/promptfoo/commit/a2caa2288e839dacef43dd8be477d2add5c5fe3b))
+* **cli:** preserve literal paths in validation errors ([#12928](https://github.com/promptfoo/promptfoo/issues/12928)) ([89af182](https://github.com/promptfoo/promptfoo/commit/89af1822e1f55ea7ae03b477c9ba03fb43501b29))
+* **cli:** recover variable names for imported evaluations ([#12957](https://github.com/promptfoo/promptfoo/issues/12957)) ([2e04553](https://github.com/promptfoo/promptfoo/commit/2e045539cd6bba3c490db9b79deb4c3637aecbcd))
+* **cli:** restrict TargetLink redirects to the same origin ([#12789](https://github.com/promptfoo/promptfoo/issues/12789)) ([68ed6c1](https://github.com/promptfoo/promptfoo/commit/68ed6c1c243159a0c808ebb6bd18524325c9cee7))
+* **code-scan:** release scan listeners and heartbeat timers ([#13002](https://github.com/promptfoo/promptfoo/issues/13002)) ([f0f212b](https://github.com/promptfoo/promptfoo/commit/f0f212bf432fd0ac00d0ba8896be7c60b04c491d))
+* **code-scan:** require confirmation before reporting PR comments ([#13067](https://github.com/promptfoo/promptfoo/issues/13067)) ([f0e34dc](https://github.com/promptfoo/promptfoo/commit/f0e34dca2764eb392fad24332234b235f8f3959c))
+* **code-scan:** stop MCP traffic when a scan ends ([#12978](https://github.com/promptfoo/promptfoo/issues/12978)) ([1591bc8](https://github.com/promptfoo/promptfoo/commit/1591bc85c5b1791ad762f01b1f75d4d89957a642))
+* **db:** delete large evaluation selections atomically ([#12951](https://github.com/promptfoo/promptfoo/issues/12951)) ([b1b990d](https://github.com/promptfoo/promptfoo/commit/b1b990dfe9508d0cede6960b786c7157835b0a09))
+* **deps:** apply Python example update rules to Poetry ([#12820](https://github.com/promptfoo/promptfoo/issues/12820)) ([f132784](https://github.com/promptfoo/promptfoo/commit/f132784e55c3196477446520868f376a97845864))
+* **deps:** enforce remote schema file boundaries ([#12821](https://github.com/promptfoo/promptfoo/issues/12821)) ([5801294](https://github.com/promptfoo/promptfoo/commit/580129416b696e17900425b7a734a1154b3f8266))
+* **deps:** keep Agents examples compatible with published CLI ([#12815](https://github.com/promptfoo/promptfoo/issues/12815)) ([9a0da5f](https://github.com/promptfoo/promptfoo/commit/9a0da5f318eb449c814eca1b08601582d2b92059))
+* **deps:** keep webpack-dev-server on Express 4 ([#12783](https://github.com/promptfoo/promptfoo/issues/12783)) ([814e6b9](https://github.com/promptfoo/promptfoo/commit/814e6b96d627f611f957e8386f139d8cb87591a0))
+* **deps:** require minimatch 11.0.10 to isolate matcher options ([#12831](https://github.com/promptfoo/promptfoo/issues/12831)) ([2c92820](https://github.com/promptfoo/promptfoo/commit/2c92820e699e596984ae89e50befb1a9beb23325))
+* **deps:** update anthropic packages ([#12810](https://github.com/promptfoo/promptfoo/issues/12810)) ([2661720](https://github.com/promptfoo/promptfoo/commit/26617207b5805606e9e14c7a0b7cbf9c31e131b8))
+* **deps:** update anthropic packages ([#12825](https://github.com/promptfoo/promptfoo/issues/12825)) ([1e7f578](https://github.com/promptfoo/promptfoo/commit/1e7f578f487c2d3ba10296c00fc0b0fcc8e262d4))
+* **deps:** update dependency @modelcontextprotocol/server-filesystem to v2.4.1 ([#13026](https://github.com/promptfoo/promptfoo/issues/13026)) ([baf9d58](https://github.com/promptfoo/promptfoo/commit/baf9d58664dbf1e8c1e6e2c47c5ac36d2e4500be))
+* **deps:** update dependency opentelemetry-api to &gt;=1.46,&lt;1.47 ([#12819](https://github.com/promptfoo/promptfoo/issues/12819)) ([2311932](https://github.com/promptfoo/promptfoo/commit/23119322b273963e6ff015bc0193e23f6e5a9b3a))
+* **deps:** update hono to 4.13.23 ([#12944](https://github.com/promptfoo/promptfoo/issues/12944)) ([9f59c6f](https://github.com/promptfoo/promptfoo/commit/9f59c6fa6a36b3100b8e7ad158658cb1a19b5981))
+* **deps:** update mongoose to 9.12.2 ([#12811](https://github.com/promptfoo/promptfoo/issues/12811)) ([b1f554b](https://github.com/promptfoo/promptfoo/commit/b1f554b3e327053cc3bfe2e9c56a3309cb48066e))
+* **deps:** update openai packages ([#12814](https://github.com/promptfoo/promptfoo/issues/12814)) ([93b4fa0](https://github.com/promptfoo/promptfoo/commit/93b4fa0953d67c22fec2d6dd97cebead1f5b82f1))
+* **deps:** update OpenAI to 7.64.0 and Codex Security to 0.11.0 ([#12822](https://github.com/promptfoo/promptfoo/issues/12822)) ([8d906a9](https://github.com/promptfoo/promptfoo/commit/8d906a92366bec2f7ce09c4500718e858a196835))
+* **deps:** update socket.io-adapter to 2.5.9 ([#12796](https://github.com/promptfoo/promptfoo/issues/12796)) ([f328165](https://github.com/promptfoo/promptfoo/commit/f328165a1798f98726a0cc00b181fd028d73139f))
+* **eval:** carry the source description into copied evaluations ([#13004](https://github.com/promptfoo/promptfoo/issues/13004)) ([a9b95be](https://github.com/promptfoo/promptfoo/commit/a9b95be97c12598e4e8b3eb8315f187b0b61e830))
+* **eval:** grade comparison candidates in column order ([#13049](https://github.com/promptfoo/promptfoo/issues/13049)) ([1422e66](https://github.com/promptfoo/promptfoo/commit/1422e662ec014d36659c23252ed0545781ba2095))
+* **eval:** keep live providers and scorers across Python hooks ([#13025](https://github.com/promptfoo/promptfoo/issues/13025)) ([cf95503](https://github.com/promptfoo/promptfoo/commit/cf955031a06c86b060dbd9b2dd90f1cf49797771))
+* **eval:** preserve stored result summaries when copying a run ([#13005](https://github.com/promptfoo/promptfoo/issues/13005)) ([bb9e820](https://github.com/promptfoo/promptfoo/commit/bb9e8204ca20a671fad630110257465fe13e02da))
+* **eval:** resolve configured graders after the beforeEach hook ([#12976](https://github.com/promptfoo/promptfoo/issues/12976)) ([67bafc4](https://github.com/promptfoo/promptfoo/commit/67bafc486aaaf4d4aadacd0e036a1d3e598163c7))
+* **eval:** retry generated IDs on database collisions ([#12932](https://github.com/promptfoo/promptfoo/issues/12932)) ([d7ee410](https://github.com/promptfoo/promptfoo/commit/d7ee41077744ab30f8dcbf724adb9b4314238708))
+* **examples:** isolate IPv4 client quotas in signature demos ([#12781](https://github.com/promptfoo/promptfoo/issues/12781)) ([8546eef](https://github.com/promptfoo/promptfoo/commit/8546eef850b13fa1d34dfa354dfb24547f7cb4db))
+* **examples:** update the Docker sandbox CA bundle floor ([#12743](https://github.com/promptfoo/promptfoo/issues/12743)) ([b7b0697](https://github.com/promptfoo/promptfoo/commit/b7b0697a696ef448baf316a776f2dd686df2b2db))
+* **mcp:** resolve Windows short directory names for dataset output ([#12933](https://github.com/promptfoo/promptfoo/issues/12933)) ([964c3da](https://github.com/promptfoo/promptfoo/commit/964c3da6181edf5f1144e6d0ad45f605a187c606))
+* **prompts:** preserve absolute script paths across Windows drives ([#12953](https://github.com/promptfoo/promptfoo/issues/12953)) ([c21d726](https://github.com/promptfoo/promptfoo/commit/c21d7265280ccd0a1a1704c718a0c413426faf79))
+* **providers:** accept Bedrock tool file templates ([#12839](https://github.com/promptfoo/promptfoo/issues/12839)) ([058dd5b](https://github.com/promptfoo/promptfoo/commit/058dd5b732045ba754d1183875db2e147c92a826))
+* **providers:** accept converted OpenAI tool shapes in the Anthropic contract ([#12974](https://github.com/promptfoo/promptfoo/issues/12974)) ([706a5a0](https://github.com/promptfoo/promptfoo/commit/706a5a039d6329f0ee32242bc3ca40443c15f0bf))
+* **providers:** accept nullable Anthropic thinking display ([#12533](https://github.com/promptfoo/promptfoo/issues/12533)) ([6d1ad9f](https://github.com/promptfoo/promptfoo/commit/6d1ad9f9e9f359a84b7d91b97e322faa116048cf))
+* **providers:** accept nullable Bedrock Claude thinking display ([#12961](https://github.com/promptfoo/promptfoo/issues/12961)) ([2dd0e33](https://github.com/promptfoo/promptfoo/commit/2dd0e33b091ca65f655e99e027e4c73a85ec11df))
+* **providers:** bill Claude fast mode and web search, and price Haiku 5.5 on Foundry ([#12021](https://github.com/promptfoo/promptfoo/issues/12021)) ([82d9c37](https://github.com/promptfoo/promptfoo/commit/82d9c37405348163b1a0db9d7b61351efe93ec5b))
+* **providers:** correct Azure Claude Sonnet 5.5 cache-read price ([#12667](https://github.com/promptfoo/promptfoo/issues/12667)) ([ca52c5d](https://github.com/promptfoo/promptfoo/commit/ca52c5d5e78f58cc6303a3c8e5502833f6902143))
+* **providers:** decode wrapped inline PFX certificates ([#12977](https://github.com/promptfoo/promptfoo/issues/12977)) ([a55d655](https://github.com/promptfoo/promptfoo/commit/a55d65518d754b389548eddfccad1fc968ac09e1))
+* **providers:** grade the Claude Agent SDK answer written after a dynamic workflow ([#12968](https://github.com/promptfoo/promptfoo/issues/12968)) ([4d7e9e2](https://github.com/promptfoo/promptfoo/commit/4d7e9e2484509e26e23bcc0d77ec83f25cd3b7b9))
+* **providers:** honor Vertex Claude prompt options and tool declarations ([#12850](https://github.com/promptfoo/promptfoo/issues/12850)) ([5e01280](https://github.com/promptfoo/promptfoo/commit/5e01280c240e67ae447fa02bf094461ce31a48b3))
+* **providers:** honour useDefaultApiKey: false on Cloudflare gateway routes ([#12971](https://github.com/promptfoo/promptfoo/issues/12971)) ([3d49c4b](https://github.com/promptfoo/promptfoo/commit/3d49c4bad65db9a83e305b12813dca5bb9fafdb5))
+* **providers:** keep Cloudflare AI Gateway credentials and routing on the gateway ([#12964](https://github.com/promptfoo/promptfoo/issues/12964)) ([7acfe19](https://github.com/promptfoo/promptfoo/commit/7acfe19698e1c4e274316ef870b6d6e6a245c21f))
+* **providers:** keep Cloudflare gateway credentials with prompt-level headers ([#12972](https://github.com/promptfoo/promptfoo/issues/12972)) ([8706ce7](https://github.com/promptfoo/promptfoo/commit/8706ce71df5ca1625d2c4fbe9dcce9ed5ee15524))
+* **providers:** keep OpenAI-Organization off non-OpenAI vendors ([#13013](https://github.com/promptfoo/promptfoo/issues/13013)) ([97f887d](https://github.com/promptfoo/promptfoo/commit/97f887d5ac118a979af0a1ab772c424ffaa29ced))
+* **providers:** keep strict and Responses-style tools when converting for Claude ([#12967](https://github.com/promptfoo/promptfoo/issues/12967)) ([addcafc](https://github.com/promptfoo/promptfoo/commit/addcafceab6fb7372de13f39e5fd005e87445720))
+* **providers:** keep xAI image requests off OPENAI_BASE_URL ([#13024](https://github.com/promptfoo/promptfoo/issues/13024)) ([c0bf582](https://github.com/promptfoo/promptfoo/commit/c0bf5821b56d9823c2ed5ae8103bb17c48725920))
+* **providers:** parse YAML chat prompts for Claude Messages ([#12963](https://github.com/promptfoo/promptfoo/issues/12963)) ([779e8a9](https://github.com/promptfoo/promptfoo/commit/779e8a9f663bb1138de1000fdc4acdf4964de59b))
+* **providers:** pass native Claude settings through Cloudflare AI Gateway ([#12841](https://github.com/promptfoo/promptfoo/issues/12841)) ([422977a](https://github.com/promptfoo/promptfoo/commit/422977af14c469d568af16d25c9c221971ba1481))
+* **providers:** preserve Claude grading metadata and refusal signals ([#12842](https://github.com/promptfoo/promptfoo/issues/12842)) ([571b412](https://github.com/promptfoo/promptfoo/commit/571b412be78de3634684c2f96e9e0a4ae0057fd5))
+* **providers:** preserve Claude prompt text and native output settings ([#12846](https://github.com/promptfoo/promptfoo/issues/12846)) ([0d73d25](https://github.com/promptfoo/promptfoo/commit/0d73d255ec46fc5cc394105652e72db79838584f))
+* **providers:** record the served model in Anthropic responses ([#12239](https://github.com/promptfoo/promptfoo/issues/12239)) ([412b178](https://github.com/promptfoo/promptfoo/commit/412b178974c9771a3c84dae8bf605ced45fa3cb9))
+* **providers:** refuse remote test rows that name local audio for openai:transcription ([#12962](https://github.com/promptfoo/promptfoo/issues/12962)) ([7d5a4e9](https://github.com/promptfoo/promptfoo/commit/7d5a4e9b3c4004f30ab504ab9f4224db98922393))
+* **providers:** retain reported usage on failed Bedrock chat completions ([#12952](https://github.com/promptfoo/promptfoo/issues/12952)) ([eeee207](https://github.com/promptfoo/promptfoo/commit/eeee20711e910ed74eb7903e474cd9d64cf5480b))
+* **providers:** send flat system blocks to Bedrock Nova ([#13000](https://github.com/promptfoo/promptfoo/issues/13000)) ([3d61a5e](https://github.com/promptfoo/promptfoo/commit/3d61a5e5da3a35de901724848323cc45975a551d))
+* **providers:** send generationConfig sampling options to Vertex Claude models ([#12557](https://github.com/promptfoo/promptfoo/issues/12557)) ([46ab896](https://github.com/promptfoo/promptfoo/commit/46ab896be07a04c50dc6d6fa80c9ab315439a825))
+* **providers:** send only the filename for ElevenLabs alignment ([#12930](https://github.com/promptfoo/promptfoo/issues/12930)) ([a55904f](https://github.com/promptfoo/promptfoo/commit/a55904fa27d88bda90938788b5c370746b1399b8))
+* **providers:** send OpenAI-Organization only on the Cloudflare openai route ([#12973](https://github.com/promptfoo/promptfoo/issues/12973)) ([c50e095](https://github.com/promptfoo/promptfoo/commit/c50e095cee2e438006959a675928ed159fc6248e))
+* **python:** handle special characters in worker temp paths ([#12949](https://github.com/promptfoo/promptfoo/issues/12949)) ([f97b495](https://github.com/promptfoo/promptfoo/commit/f97b4950bc66f45263aa6065f70ca15e9253ebb9))
+* **python:** preserve Unicode in legacy prompt output ([#12931](https://github.com/promptfoo/promptfoo/issues/12931)) ([18d8435](https://github.com/promptfoo/promptfoo/commit/18d8435dc1e03993a435d00370e61bb378865c20))
+* **redteam:** render literal prompts with local FFmpeg ([#12947](https://github.com/promptfoo/promptfoo/issues/12947)) ([f311e3a](https://github.com/promptfoo/promptfoo/commit/f311e3a0ee5b9fae5ecf40957c5d7143e88ed68f))
+* **redteam:** require patched PyJWT in CloudSwag demo ([#12779](https://github.com/promptfoo/promptfoo/issues/12779)) ([b345cb8](https://github.com/promptfoo/promptfoo/commit/b345cb8e60df6b09a32f171d50afa80eb3d49429))
+* **redteam:** wrap image prompts by rendered width ([#12958](https://github.com/promptfoo/promptfoo/issues/12958)) ([2cc414d](https://github.com/promptfoo/promptfoo/commit/2cc414dd79ae7babb9ce2a0d5836e409fa56005e))
+* **ui:** track unsaved wizard edits against successful saves ([#12969](https://github.com/promptfoo/promptfoo/issues/12969)) ([c10936c](https://github.com/promptfoo/promptfoo/commit/c10936c8e00d7d9eccd444576bb168c18bbbc9ba))
+* **webui:** clarify scan results and simplify setup ([#13008](https://github.com/promptfoo/promptfoo/issues/13008)) ([674a937](https://github.com/promptfoo/promptfoo/commit/674a93752309b3ee2ed8e83757ffb137ce693ee1))
+* **webui:** clear eval drawer copy timers on unmount ([#13068](https://github.com/promptfoo/promptfoo/issues/13068)) ([83fd78b](https://github.com/promptfoo/promptfoo/commit/83fd78b2304310ea181d350b1e466008f3476ee7))
+
+
+### Performance Improvements
+
+* **providers:** collect each Bedrock chat stream once ([#12956](https://github.com/promptfoo/promptfoo/issues/12956)) ([34dc9e1](https://github.com/promptfoo/promptfoo/commit/34dc9e199944dc6a76fc34a2646be38d63676fbb))
+
 ## [0.127.0](https://github.com/promptfoo/promptfoo/compare/0.126.0...0.127.0) (2026-12-02)
 
 ### ⚠ BREAKING CHANGES
